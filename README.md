@@ -84,17 +84,11 @@ A guide to the rituals of a Bengali wedding, and a shop for the things they need
 
 `Next.js` · `React` · `TypeScript` · `Prisma` · `PostgreSQL` · `Tailwind CSS`
 
-### 📈 Momentum 15
-
-Picks 15 NSE stocks once a month by a fixed rule and tracks them on paper against the Nifty 50. Grew out of my Swing Stockpicker experiments. Paper only and still unproven; not investment advice.
-
-`Node.js` · `Express` · `React` · `SQLite` · `NSE Data`
-
 ### 🎞️ LifeArchive
 
 <img src="assets/lifearchive.gif" width="100%" alt="LifeArchive turning a short written story into a film: matching each line to a clip, then playing the result">
 
-A local-first video journal. Write about a day and it matches each moment to your own footage, explains every pick and drafts a quiet memory film to review. Scenes, sounds and speech are found on the Mac itself, originals are never touched and nothing is published automatically. *The clip uses a sample story and footage from my M4 project.*
+A local-first video journal. Write about a day and it matches each moment to your own footage, explains every pick and drafts a quiet memory film to review. Scenes, sounds and speech are found on the Mac itself, originals are never touched and nothing is published automatically. *The clip uses a sample story and stock landscape shots.*
 
 `Python` · `FFmpeg` · `SQLite` · `whisper.cpp`
 
@@ -109,6 +103,14 @@ A personal assistant that runs on my own machine, with voice, memory and modular
 ---
 
 ## Past Projects
+
+### 📈 SwingPro
+
+<img src="assets/swingpro.gif" width="100%" alt="SwingPro: the day's picks, a trade setup with its chart, the portfolio in dark and light, and backtest results">
+
+A dashboard for swing trading on the Indian stock market: daily picks with the reasons behind them, position sizing, paper trading and backtests. I retired it when testing didn't support the strategy. *The clip uses made-up companies and numbers. Not investment advice.*
+
+`React` · `Vite` · `Node.js` · `Express` · `SQLite`
 
 ### 🏢 H Holdings (2024)
 
