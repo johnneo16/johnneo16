@@ -75,6 +75,14 @@ A housing society's whole water supply in one place. It forecasts when each tank
 
 `Next.js` · `React` · `TypeScript` · `Tailwind CSS` · `Motion`
 
+### ⚡ Chowdhury Electricals
+
+<img src="assets/chowdhury-electricals.gif" width="100%" alt="The Chowdhury Electricals store: home, shop categories, refurbished motors and motor repair">
+
+An online store for an electrical parts and motor repair shop. Customers browse 14 categories with custom part drawings, look through refurbished motors and request a repair.
+
+`Next.js` · `React` · `TypeScript` · `Tailwind CSS`
+
 ### 🪔 Biye Bari
 
 <img src="assets/biye-bari.gif" width="100%" alt="Biye Bari: the home page in English and Bengali, filling wedding gift trays, and the illustrated shop">
