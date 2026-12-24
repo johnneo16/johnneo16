@@ -4,7 +4,7 @@
 
 ### Senior Software Engineer
 
-*Interactive front-end and UI, built with AI. Enterprise FinTech by day.*
+*Enterprise FinTech at Q2 Software. Interactive front-end and UI, built with AI.*
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/arindam-chowdhury16)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:arinchowdhury16@gmail.com)
@@ -15,19 +15,18 @@
 
 ## About
 
+I'm a Senior Software Engineer on the **Symphonix product team at Q2 Software**, building FinTech platforms used by banks and credit unions on Salesforce, with Apex and Lightning Web Components.
+
 I build interfaces people want to play with. Front-end is where I'm strongest: interactive 3D, motion, and the small details that make a screen feel right. The projects below are the best proof.
 
 AI is part of how I work. I use Claude to go from idea to working product quickly, and I build with it too, from local assistants to multi-agent tools. The taste and the final call stay mine.
-
-By day I'm a Senior Software Engineer on the **Symphonix product team at Q2 Software**, building FinTech platforms used by banks and credit unions on Salesforce, with Apex and Lightning Web Components.
 
 ```yaml
 role:       Senior Software Engineer @ Q2 Software (Symphonix)
 location:   Bangalore, India
 experience: 6+ years
 strengths:  Front-end & UI · Interactive 3D · Building with AI
-day job:    FinTech platforms · Salesforce · System architecture
-interests:  AI / LLMs · Markets · IoT · Engineering craft
+focus:      FinTech platforms · Salesforce · System architecture
 ```
 
 ---
@@ -178,31 +177,6 @@ An earlier website for a company working across farming, warehousing, transport 
 ![Claude](https://img.shields.io/badge/-Claude_API-D97757?style=flat-square&logo=anthropic&logoColor=white)
 
 </div>
-
----
-
-## Recent Work
-
-> Most of my recent work lives in private repositories (client and family businesses, plus products in progress), so the contribution graph above understates it.
-
-### ⚡ Chowdhury Electricals
-
-<img src="assets/chowdhury-electricals.gif" width="100%" alt="The redesigned Chowdhury Electricals store: home, shop categories, refurbished motors and motor repair">
-
-Taking my family's 50-year-old electricals business in Bankura online: a shop with 14 categories and its own part drawings, refurbished motors, and repair requests. *(in progress)*
-
-`Next.js` · `React` · `TypeScript` · `Tailwind CSS`
-
----
-
-## Currently
-
-```text
-💼 Working      →  Senior Software Engineer · Q2 Software (Symphonix FinTech)
-🚀 Building     →  Interactive 3D on the web, and the projects above
-🧪 Exploring    →  Multi-agent LLM patterns, AI tooling for small businesses
-📸 Off hours    →  Wildlife photography (Sony A7IV) — Tadoba, Panna, Sundarbans
-```
 
 ---
 
