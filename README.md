@@ -62,11 +62,11 @@ An online store for a football boot specialist in Bankura. Shoppers filter by br
 
 ### 💧 [AquaTrack](https://github.com/johnneo16/aquatrack-v2)
 
-<a href="https://github.com/johnneo16/aquatrack-v2"><img src="assets/aquatrack.gif" width="100%" alt="AquaTrack showing live tank levels, history and alerts"></a>
+<a href="https://github.com/johnneo16/aquatrack-v2"><img src="assets/aquatrack.gif" width="100%" alt="AquaTrack: moving a building on the site drawing, sending a tanker, asking the city for more water and checking the bills"></a>
 
-A live dashboard for a housing society's water network. It simulates eight tanks, streams their levels in real time, raises graded alerts and calls for a tanker when one stays critical. A from-scratch rebuild of my final-year IoT project.
+A housing society's whole water supply in one place. It forecasts when each tank runs dry, points to the pump or valve to fix, sends a tanker, asks the city for extra water and checks its bills against the meter. A from-scratch rebuild of my final-year IoT project, running on simulated data.
 
-`Node.js` · `WebSocket` · `D3` · `ECharts`
+`Next.js` · `React` · `TypeScript` · `Tailwind CSS` · `Motion`
 
 ### 📈 Momentum 15
 
