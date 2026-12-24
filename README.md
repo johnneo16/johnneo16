@@ -76,6 +76,14 @@ A housing society's whole water supply in one place. It forecasts when each tank
 
 `Next.js` · `React` · `TypeScript` · `Tailwind CSS` · `Motion`
 
+### 🪔 Biye Bari
+
+<img src="assets/biye-bari.gif" width="100%" alt="Biye Bari: the home page in English and Bengali, filling wedding gift trays, and the illustrated shop">
+
+A guide to the rituals of a Bengali wedding, and a shop for the things they need, in English and Bengali. Families get a day-by-day plan, fill their tattva trays and order what is missing. A working demo; no payment is taken and nothing is shipped.
+
+`Next.js` · `React` · `TypeScript` · `Prisma` · `PostgreSQL` · `Tailwind CSS`
+
 ### 📈 Momentum 15
 
 Picks 15 NSE stocks once a month by a fixed rule and tracks them on paper against the Nifty 50. Grew out of my Swing Stockpicker experiments. Paper only and still unproven; not investment advice.
@@ -84,27 +92,19 @@ Picks 15 NSE stocks once a month by a fixed rule and tracks them on paper agains
 
 ### 🎞️ LifeArchive
 
-A local-first video journal. It catalogues footage by date and outing, finds scenes, sounds and speech on the Mac itself, and drafts quiet memory films for me to review. Originals are never touched and nothing is published automatically.
+<img src="assets/lifearchive.gif" width="100%" alt="LifeArchive turning a short written story into a film: matching each line to a clip, then playing the result">
+
+A local-first video journal. Write about a day and it matches each moment to your own footage, explains every pick and drafts a quiet memory film to review. Scenes, sounds and speech are found on the Mac itself, originals are never touched and nothing is published automatically. *The clip uses a sample story and footage from my M4 project.*
 
 `Python` · `FFmpeg` · `SQLite` · `whisper.cpp`
 
 ### 🤖 JARVIS
 
-A personal assistant that runs on my own machine, with voice, memory and modular MCP servers for local tools.
+<img src="assets/jarvis.gif" width="100%" alt="The JARVIS dashboard: a chat using calendar and weather tools, the tool list and the agent graph">
+
+A personal assistant that runs on my own machine, with voice, memory and modular MCP servers for local tools. *The clip shows the real dashboard with a scripted sample conversation.*
 
 `Python` · `LangGraph` · `Ollama` · `MCP` · `React`
-
----
-
-## Personal Learning Projects
-
-> Small, self-directed projects I work on outside my day job to stay broad and curious.
-
-### 🤝 [Open Multi-Agent](https://github.com/johnneo16/open-multi-agent)
-
-My fork of an open-source TypeScript framework, used to study multi-agent orchestration: one `runTeam()` call decomposes a goal into tasks and runs them in parallel. Three dependencies, no SDK bloat. An experiment in distilling agentic behaviour to its essentials.
-
-`TypeScript` · `Multi-Agent` · `LLM Orchestration` · `Open Source`
 
 ---
 
@@ -183,8 +183,13 @@ An earlier website for a company working across farming, warehousing, transport 
 
 > Most of my recent work lives in private repositories (client and family businesses, plus products in progress), so the contribution graph above understates it.
 
-- **Lakshya** — a launch studio for Indian consumer brands: registrations, brand, website and marketplace launch, with AI doing the busywork. *(in progress)*
-- **Chowdhury Electricals** — taking a 50-year-old family electricals business online. *(in progress)*
+### ⚡ Chowdhury Electricals
+
+<img src="assets/chowdhury-electricals.gif" width="100%" alt="The redesigned Chowdhury Electricals store: home, shop categories, refurbished motors and motor repair">
+
+Taking my family's 50-year-old electricals business in Bankura online: a shop with 14 categories and its own part drawings, refurbished motors, and repair requests. *(in progress)*
+
+`Next.js` · `React` · `TypeScript` · `Tailwind CSS`
 
 ---
 
@@ -192,7 +197,7 @@ An earlier website for a company working across farming, warehousing, transport 
 
 ```text
 💼 Working      →  Senior Software Engineer · Q2 Software (Symphonix FinTech)
-🚀 Building     →  Lakshya, a launch studio for Indian consumer brands
+🚀 Building     →  Interactive 3D on the web, and the projects above
 🧪 Exploring    →  Multi-agent LLM patterns, AI tooling for small businesses
 📸 Off hours    →  Wildlife photography (Sony A7IV) — Tadoba, Panna, Sundarbans
 ```
