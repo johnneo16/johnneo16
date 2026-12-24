@@ -4,7 +4,7 @@
 
 ### Senior Software Engineer
 
-*Enterprise FinTech by day. Curious generalist after hours.*
+*Interactive front-end and UI, built with AI. Enterprise FinTech by day.*
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/arindam-chowdhury16)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:arinchowdhury16@gmail.com)
@@ -15,15 +15,18 @@
 
 ## About
 
-I'm a Senior Software Engineer on the **Symphonix product team at Q2 Software**, where I've spent the last several years building FinTech platforms used by banks and credit unions. My core craft is the Salesforce ecosystem — Apex, Lightning Web Components, complex data architectures — and the architectural decisions behind production software customers depend on.
+I build interfaces people want to play with. Front-end is where I'm strongest: interactive 3D, motion, and the small details that make a screen feel right. The projects below are the best proof.
 
-Outside of work I'm a curious generalist. I take on small learning projects in adjacent domains — analysing market data, exploring multi-agent LLM tooling, prototyping IoT pipelines on AWS, the occasional design exercise. They keep my skills broad and remind me what it's like to start from zero.
+AI is part of how I work. I use Claude to go from idea to working product quickly, and I build with it too, from local assistants to multi-agent tools. The taste and the final call stay mine.
+
+By day I'm a Senior Software Engineer on the **Symphonix product team at Q2 Software**, building FinTech platforms used by banks and credit unions on Salesforce, with Apex and Lightning Web Components.
 
 ```yaml
 role:       Senior Software Engineer @ Q2 Software (Symphonix)
 location:   Bangalore, India
 experience: 6+ years
-core:       Salesforce ecosystem · FinTech platforms · System architecture
+strengths:  Front-end & UI · Interactive 3D · Building with AI
+day job:    FinTech platforms · Salesforce · System architecture
 interests:  AI / LLMs · Markets · IoT · Engineering craft
 ```
 
@@ -41,19 +44,25 @@ A 3D car configurator that runs in the browser. Choose the paint, wraps, wheels,
 
 `Three.js` · `Blender` · `Web Audio` · `JavaScript` · **[Try it live](https://bmw-m4-configurator.vercel.app)**
 
-### 🎨 Like Water
+### 🎨 [Like Water](https://likewater.in)
+
+<a href="https://likewater.in"><img src="assets/like-water.gif" width="100%" alt="Scrolling the Like Water site as the 3D can turns and changes flavour"></a>
 
 The launch site for a hydration drink brand, built around a 3D can you can spin, with water moving inside it. I modelled the can in Blender and handled the branding, waitlist and marketing automation too.
 
-`Three.js` · `Blender` · `Cloudflare Workers` · `n8n` · `Gemini API`
+`Three.js` · `Blender` · `Cloudflare Workers` · `n8n` · `Gemini API` · **[See it live](https://likewater.in)**
 
 ### ⚽ [Zico Sports](https://github.com/johnneo16/zico-sports)
+
+<a href="https://github.com/johnneo16/zico-sports"><img src="assets/zico-sports.gif" width="100%" alt="The Zico Sports store, from the home page to a jersey in the cart"></a>
 
 An online store for a football boot specialist in Bankura. Shoppers filter by brand and playing surface, check sizes and fill a cart, and the owner manages products from an admin panel.
 
 `React` · `Vite` · `JavaScript` · `CSS`
 
 ### 💧 [AquaTrack](https://github.com/johnneo16/aquatrack-v2)
+
+<a href="https://github.com/johnneo16/aquatrack-v2"><img src="assets/aquatrack.gif" width="100%" alt="AquaTrack showing live tank levels, history and alerts"></a>
 
 A live dashboard for a housing society's water network. It simulates eight tanks, streams their levels in real time, raises graded alerts and calls for a tanker when one stays critical. A from-scratch rebuild of my final-year IoT project.
 
@@ -97,6 +106,18 @@ My fork of an open-source TypeScript framework, used to study multi-agent orches
 
 ---
 
+## Past Projects
+
+### 🏢 H Holdings (2024)
+
+<img src="assets/h-holdings.gif" width="100%" alt="The 2024 H Holdings website: hero panels, mission and industry cards">
+
+An earlier website for a company working across farming, warehousing, transport and property, which I designed and built in 2024, with moving hero panels and scroll animation throughout. The company's current site is not my work.
+
+`HTML` · `CSS` · `JavaScript` · `GSAP` · `Bootstrap`
+
+---
+
 ## Tech Stack
 
 <table>
@@ -106,6 +127,7 @@ My fork of an open-source TypeScript framework, used to study multi-agent orches
 **Frontend & Web**
 - JavaScript, TypeScript
 - React, Next.js
+- Three.js, WebGL, Blender
 - Lightning Web Components (LWC)
 - Tailwind CSS, Vite
 
@@ -161,7 +183,6 @@ My fork of an open-source TypeScript framework, used to study multi-agent orches
 
 - **Lakshya** — a launch studio for Indian consumer brands: registrations, brand, website and marketplace launch, with AI doing the busywork. *(in progress)*
 - **Chowdhury Electricals** — taking a 50-year-old family electricals business online. *(in progress)*
-- **H Holdings** — multi-sector corporate website, wireframes to launch. [hholdings.in](https://hholdings.in)
 
 ---
 
