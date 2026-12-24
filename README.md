@@ -52,6 +52,14 @@ The launch site for a hydration drink brand, built around a 3D can you can spin,
 
 `Three.js` · `Blender` · `Cloudflare Workers` · `n8n` · `Gemini API` · **[See it live](https://likewater.in)**
 
+### 🏦 [IntelliLend](https://intellilend.vercel.app)
+
+<a href="https://intellilend.vercel.app"><img src="assets/intellilend.gif" width="100%" alt="IntelliLend: applying for a loan by chat, then a credit officer approving it from the lender's queue"></a>
+
+A lending workspace where agents do the legwork and a person makes every credit decision. Borrowers apply by chat, agents read the statement, check it against lending policy and propose an outcome, and a credit officer approves or declines with the evidence in view. A demo with sample data, not a real lender.
+
+`Next.js` · `React` · `TypeScript` · `Tailwind CSS` · **[Try it live](https://intellilend.vercel.app)** · **[Code](https://github.com/johnneo16/intellilend)**
+
 ### ⚽ [Zico Sports](https://github.com/johnneo16/zico-sports)
 
 <a href="https://github.com/johnneo16/zico-sports"><img src="assets/zico-sports.gif" width="100%" alt="The Zico Sports store, from the home page to a jersey in the cart"></a>
@@ -91,12 +99,6 @@ A personal assistant that runs on my own machine, with voice, memory and modular
 ## Personal Learning Projects
 
 > Small, self-directed projects I work on outside my day job to stay broad and curious.
-
-### 🏦 [IntelliLend](https://github.com/johnneo16/intellilend)
-
-An architecture and design study for a lending lifecycle platform. The interesting bits: monorepo architecture (Next.js + NestJS via Turborepo), Supabase with RLS, and lifecycle-aware UI theming. Built to deepen my multi-app architectural skills.
-
-`Next.js` · `NestJS` · `Turborepo` · `Supabase` · `Prisma`
 
 ### 🤝 [Open Multi-Agent](https://github.com/johnneo16/open-multi-agent)
 
