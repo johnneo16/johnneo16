@@ -31,9 +31,57 @@ focus:      FinTech platforms · Salesforce · System architecture
 
 ---
 
-## In Development
+## Skills
 
-> What I'm building right now. New projects land here as they take shape.
+**Frontend**<br>
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white)
+![WebGL](https://img.shields.io/badge/WebGL-990000?style=flat-square&logo=webgl&logoColor=white)
+![Blender](https://img.shields.io/badge/Blender-E87D0D?style=flat-square&logo=blender&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+
+**Salesforce**<br>
+![Salesforce](https://img.shields.io/badge/Salesforce-00A1E0?style=flat-square)
+![Apex](https://img.shields.io/badge/Apex-00A1E0?style=flat-square)
+![Lightning Web Components](https://img.shields.io/badge/Lightning%20Web%20Components-00A1E0?style=flat-square)
+![Flows](https://img.shields.io/badge/Flows-00A1E0?style=flat-square)
+![Experience Cloud](https://img.shields.io/badge/Experience%20Cloud-00A1E0?style=flat-square)
+
+**Backend & data**<br>
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
+
+**AI**<br>
+![Claude API](https://img.shields.io/badge/Claude%20API-D97757?style=flat-square&logo=anthropic&logoColor=white)
+![Gemini API](https://img.shields.io/badge/Gemini%20API-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP-000000?style=flat-square&logo=modelcontextprotocol&logoColor=white)
+![Multi-agent](https://img.shields.io/badge/Multi--agent-444444?style=flat-square)
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
+
+**Cloud & DevOps**<br>
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square)
+![Cloudflare Workers](https://img.shields.io/badge/Cloudflare%20Workers-F38020?style=flat-square&logo=cloudflare&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
+![Render](https://img.shields.io/badge/Render-000000?style=flat-square&logo=render&logoColor=white)
+![Fly.io](https://img.shields.io/badge/Fly.io-24175B?style=flat-square&logo=flydotio&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+
+---
+
+## Selected Projects
 
 ### 🏁 [BMW M4: build it, then drive it](https://bmw-m4-configurator.vercel.app)
 
@@ -107,10 +155,6 @@ A personal assistant that runs on my own machine, with voice, memory and modular
 
 `Python` · `LangGraph` · `Ollama` · `MCP` · `React`
 
----
-
-## Past Projects
-
 ### 📈 SwingPro
 
 <img src="assets/swingpro.gif" width="100%" alt="SwingPro: the day's picks, a trade setup with its chart, the portfolio in dark and light, and backtest results">
@@ -118,94 +162,3 @@ A personal assistant that runs on my own machine, with voice, memory and modular
 A dashboard for swing trading on the Indian stock market: daily picks with the reasons behind them, position sizing, paper trading and backtests. I retired it when testing didn't support the strategy. *The clip uses made-up companies and numbers. Not investment advice.*
 
 `React` · `Vite` · `Node.js` · `Express` · `SQLite`
-
-### 🏢 H Holdings (2024)
-
-<img src="assets/h-holdings.gif" width="100%" alt="The 2024 H Holdings website: hero panels, mission and industry cards">
-
-An earlier website for a company working across farming, warehousing, transport and property, which I designed and built in 2024, with moving hero panels and scroll animation throughout. The company's current site is not my work.
-
-`HTML` · `CSS` · `JavaScript` · `GSAP` · `Bootstrap`
-
----
-
-## Tech Stack
-
-<table>
-<tr>
-<td valign="top" width="50%">
-
-**Frontend & Web**
-- JavaScript, TypeScript
-- React, Next.js
-- Three.js, WebGL, Blender
-- Lightning Web Components (LWC)
-- Tailwind CSS, Vite
-
-**Backend & Data**
-- Node.js, Express, NestJS
-- Python, FastAPI
-- PostgreSQL, SQLite, Supabase
-- Prisma, REST, GraphQL
-
-</td>
-<td valign="top" width="50%">
-
-**Cloud & DevOps**
-- AWS (IoT Core, Lambda, DynamoDB)
-- Vercel, Render, Fly.io
-- Docker, GitHub Actions
-- Cloudflare Workers + R2
-
-**AI & Salesforce**
-- Claude API, Gemini API
-- Model Context Protocol (MCP)
-- Multi-agent orchestration, n8n
-- Apex, Flows, Experience Cloud
-
-</td>
-</tr>
-</table>
-
-<div align="center">
-
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/-Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![NestJS](https://img.shields.io/badge/-NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Salesforce](https://img.shields.io/badge/-Salesforce-00A1E0?style=flat-square&logo=salesforce&logoColor=white)
-![AWS](https://img.shields.io/badge/-AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
-![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Tailwind](https://img.shields.io/badge/-Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![Supabase](https://img.shields.io/badge/-Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
-![Claude](https://img.shields.io/badge/-Claude_API-D97757?style=flat-square&logo=anthropic&logoColor=white)
-
-</div>
-
----
-
-## Philosophy
-
-> *"I'm less interested in writing code and more interested in understanding leverage —*
-> *where a small, precise intervention creates disproportionate output."*
-
-The thread connecting my work — both at Q2 and on personal projects — is **systems thinking**. Whether it's a Salesforce architecture serving banking customers or a small sensor pipeline on AWS, it's the same problem shape: identify the constraint, design the intervention, measure the outcome.
-
-Happy to discuss engineering, FinTech, or interesting technical problems — drop me a line.
-
----
-
-<div align="center">
-
-### Let's connect
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-arindam--chowdhury16-0077B5?style=flat-square&logo=linkedin)](https://linkedin.com/in/arindam-chowdhury16)
-[![Email](https://img.shields.io/badge/Email-arinchowdhury16@gmail.com-D14836?style=flat-square&logo=gmail)](mailto:arinchowdhury16@gmail.com)
-
-<sub><i>Engineering is craft. Always learning.</i></sub>
-
-</div>
