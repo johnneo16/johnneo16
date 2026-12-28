@@ -99,14 +99,6 @@ The launch site for a hydration drink brand, built around a 3D can you can spin,
 
 `Three.js` · `Blender` · `Cloudflare Workers` · `n8n` · `Gemini API` · **[See it live](https://likewater.in)**
 
-### 🏦 [IntelliLend](https://intellilend.vercel.app)
-
-<a href="https://intellilend.vercel.app"><img src="assets/intellilend.gif" width="100%" alt="IntelliLend: applying for a loan by chat, then a credit officer approving it from the lender's queue"></a>
-
-A lending workspace where agents do the legwork and a person makes every credit decision. Borrowers apply by chat, agents read the statement, check it against lending policy and propose an outcome, and a credit officer approves or declines with the evidence in view. A demo with sample data, not a real lender.
-
-`Next.js` · `React` · `TypeScript` · `Tailwind CSS` · **[Try it live](https://intellilend.vercel.app)** · **[Code](https://github.com/johnneo16/intellilend)**
-
 ### ⚽ [Zico Sports](https://github.com/johnneo16/zico-sports)
 
 <a href="https://github.com/johnneo16/zico-sports"><img src="assets/zico-sports.gif" width="100%" alt="The Zico Sports store, from the home page to a jersey in the cart"></a>
@@ -154,11 +146,3 @@ A local-first video journal. Write about a day and it matches each moment to you
 A personal assistant that runs on my own machine, with voice, memory and modular MCP servers for local tools. *The clip shows the real dashboard with a scripted sample conversation.*
 
 `Python` · `LangGraph` · `Ollama` · `MCP` · `React`
-
-### 📈 SwingPro
-
-<img src="assets/swingpro.gif" width="100%" alt="SwingPro: the day's picks, a trade setup with its chart, the portfolio in dark and light, and backtest results">
-
-A dashboard for swing trading on the Indian stock market: daily picks with the reasons behind them, position sizing, paper trading and backtests. I retired it when testing didn't support the strategy. *The clip uses made-up companies and numbers. Not investment advice.*
-
-`React` · `Vite` · `Node.js` · `Express` · `SQLite`
