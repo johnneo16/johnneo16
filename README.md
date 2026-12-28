@@ -141,8 +141,8 @@ A local-first video journal. Write about a day and it matches each moment to you
 
 ### 🤖 JARVIS
 
-<img src="assets/jarvis.gif" width="100%" alt="The JARVIS dashboard: a chat using calendar and weather tools, the tool list and the agent graph">
+<img src="assets/jarvis.gif" width="100%" alt="JARVIS listening as a figure made of particles, then answering out loud as a sphere of folding light">
 
-A personal assistant that runs on my own machine, with voice, memory and modular MCP servers for local tools. *The clip shows the real dashboard with a scripted sample conversation.*
+A voice assistant for my Mac. You talk, and a figure made of particles moves with your voice; it answers out loud as a sphere of folding light. It can use my calendar, files, apps and the web, and asks before anything risky. *The clip shows the real app with a scripted sample conversation.*
 
-`Python` · `LangGraph` · `Ollama` · `MCP` · `React`
+`Python` · `FastAPI` · `React` · `Three.js` · `MCP` · `Groq` · `Deepgram` · `Murf`
