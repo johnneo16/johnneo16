@@ -99,6 +99,14 @@ The launch site for a hydration drink brand, built around a 3D can you can spin,
 
 `Three.js` · `Blender` · `Cloudflare Workers` · `n8n` · `Gemini API` · **[See it live](https://likewater.in)**
 
+### 💊 Lakshan
+
+<img src="assets/lakshan.gif" width="100%" alt="Lakshan: an azithromycin pill made of particles enters the body, then side effects as a table by illness, on a 3D body and trial by trial">
+
+What does a medicine really add? Lakshan compares side effects on 13 medicines with a placebo, using results from 470 clinical trials on ClinicalTrials.gov. A particle animation follows the pill into the body, then the numbers open up as charts, a 3D body and a view of every trial. A research prototype, not medical advice. *3D anatomy adapted from BodyParts3D, © The Database Center for Life Science ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)), and Z-Anatomy ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)).*
+
+`Three.js` · `D3` · `JavaScript` · `Python`
+
 ### ⚽ [Zico Sports](https://github.com/johnneo16/zico-sports)
 
 <a href="https://github.com/johnneo16/zico-sports"><img src="assets/zico-sports.gif" width="100%" alt="The Zico Sports store, from the home page to a jersey in the cart"></a>
