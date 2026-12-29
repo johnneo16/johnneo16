@@ -148,13 +148,13 @@ A guide to the rituals of a Bengali wedding, and a shop for the things they need
 
 `Next.js` · `React` · `TypeScript` · `Prisma` · `PostgreSQL` · `Tailwind CSS`
 
-### 🎞️ LifeArchive
+### 🎞️ [LifeArchive](https://github.com/johnneo16/lifearchive-public)
 
-<img src="assets/lifearchive.gif" width="100%" alt="LifeArchive turning a short written story into a film: matching each line to a clip, then playing the result">
+<a href="https://github.com/johnneo16/lifearchive-public"><img src="assets/lifearchive.gif" width="100%" alt="The LifeArchive editor: playing a film, grading a sunset with colour wheels, trimming and moving shots, then switching to a tall version"></a>
 
-A local-first video journal. Write about a day and it matches each moment to your own footage, explains every pick and drafts a quiet memory film to review. Scenes, sounds and speech are found on the Mac itself, originals are never touched and nothing is published automatically. *The clip uses a sample story and stock landscape shots.*
+Turns a journal entry and your own footage into a film, on your own Mac. Write about a day and it matches each moment to a clip and explains every pick. Then change anything in a live editor: trim, reorder, reframe, rewrite, and grade with colour wheels, or send the cut to DaVinci Resolve. Originals are never touched and nothing is uploaded. Open source under the MIT licence, with a one-command demo. *The clip uses the demo's drawn scenes and invented journal.*
 
-`Python` · `FFmpeg` · `SQLite` · `whisper.cpp`
+`Python` · `FFmpeg` · `JavaScript` · `WebGL` · `SQLite` · **[See the code](https://github.com/johnneo16/lifearchive-public)**
 
 ### 🤖 JARVIS
 
