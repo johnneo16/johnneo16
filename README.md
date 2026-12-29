@@ -39,6 +39,7 @@ focus:      FinTech platforms · Salesforce · System architecture
 ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
 ![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white)
+![D3.js](https://img.shields.io/badge/D3.js-F9A03C?style=flat-square&logo=d3&logoColor=white)
 ![WebGL](https://img.shields.io/badge/WebGL-990000?style=flat-square&logo=webgl&logoColor=white)
 ![Blender](https://img.shields.io/badge/Blender-E87D0D?style=flat-square&logo=blender&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
@@ -99,13 +100,13 @@ The launch site for a hydration drink brand, built around a 3D can you can spin,
 
 `Three.js` · `Blender` · `Cloudflare Workers` · `n8n` · `Gemini API` · **[See it live](https://likewater.in)**
 
-### 💊 Lakshan
+### 📊 Lakshan: interactive data visualization
 
-<img src="assets/lakshan.gif" width="100%" alt="Lakshan: an azithromycin pill made of particles enters the body, then side effects as a table by illness, on a 3D body and trial by trial">
+<img src="assets/lakshan.gif" width="100%" alt="Lakshan, a data visualization: a particle opening, then a heatmap, a 3D body map and a 3D scatter plot of trial results">
 
-What does a medicine really add? Lakshan compares side effects on 13 medicines with a placebo, using results from 470 clinical trials on ClinicalTrials.gov. A particle animation follows the pill into the body, then the numbers open up as charts, a 3D body and a view of every trial. A research prototype, not medical advice. *3D anatomy adapted from BodyParts3D, © The Database Center for Life Science ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)), and Z-Anatomy ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)).*
+A data-visualization project that turns 470 public clinical trials into charts you can explore. A particle animation leads into D3 charts and heatmaps, then a 3D body map, a million-dot risk view and a 3D scatter plot with every trial as its own point. The dataset is side effects of 13 medicines against a placebo, cleaned and combined in Python from ClinicalTrials.gov. A visualization prototype, not medical advice. *3D anatomy adapted from BodyParts3D, © The Database Center for Life Science ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)), and Z-Anatomy ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)).*
 
-`Three.js` · `D3` · `JavaScript` · `Python`
+`Data visualization` · `D3` · `Three.js` · `JavaScript` · `Python`
 
 ### ⚽ [Zico Sports](https://github.com/johnneo16/zico-sports)
 
