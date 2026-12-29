@@ -100,6 +100,14 @@ The launch site for a hydration drink brand, built around a 3D can you can spin,
 
 `Three.js` · `Blender` · `Cloudflare Workers` · `n8n` · `Gemini API` · **[See it live](https://likewater.in)**
 
+### 🫁 [BioScope 3D](https://github.com/johnneo16/bioscope)
+
+<a href="https://github.com/johnneo16/bioscope"><img src="assets/bioscope.gif" width="100%" alt="BioScope 3D: choosing the lungs on a 3D body, adding a symptom, then the health profile with blood pressure and medicine charts"></a>
+
+Explore the body in 3D and prepare for a doctor's visit. Choose where it hurts and see where that pain can also be felt, how soon to get care and what to ask. An optional health profile keeps symptoms, readings, medicines and reports encrypted on your own computer. Fixed rules decide the urgency, not AI. For education only: it is not a diagnosis and has not been reviewed by a clinician. *The clip uses a made-up person. 3D anatomy adapted from BodyParts3D, © The Database Center for Life Science ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)), and Z-Anatomy ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)).*
+
+`React` · `TypeScript` · `Three.js` · `Python` · `FastAPI`
+
 ### 📊 Lakshan: interactive data visualization
 
 <img src="assets/lakshan.gif" width="100%" alt="Lakshan, a data visualization: a particle opening, then a heatmap, a 3D body map and a 3D scatter plot of trial results">
