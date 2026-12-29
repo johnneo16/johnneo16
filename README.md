@@ -152,6 +152,6 @@ A local-first video journal. Write about a day and it matches each moment to you
 
 <img src="assets/jarvis.gif" width="100%" alt="A particle hand turns a ring of song panels, pinches one to play it, lowers and raises the volume, then closes it with a fist">
 
-A voice assistant for my Mac that also follows my hands. I ask out loud, and what it finds appears as a ring of 3D panels: swipe to turn it, pinch to choose, pinch and move for volume, make a fist to close. It plays YouTube and Spotify, uses my calendar, files, apps and the web, and asks before anything risky. Hand tracking runs on the Mac, so the camera picture never leaves it. *The clip shows the real app with sample songs and hand photos played through a test camera.*
+A voice assistant for my Mac that also follows my hands. I ask out loud, and what it finds appears as a ring of 3D panels: swipe to turn it, pinch to choose, pinch and move for volume, make a fist to close. While something plays I can also just say "louder", "pause" or "Jarvis, who sings this?". It plays YouTube and Spotify, uses my calendar, files, apps and the web, and asks before anything risky. Hand tracking runs on the Mac, so the camera picture never leaves it. *The clip shows the real app with sample songs and hand photos played through a test camera.*
 
 `Python` · `FastAPI` · `React` · `Three.js` · `MediaPipe` · `MCP` · `Groq` · `Gemini` · `Deepgram` · `Murf`
