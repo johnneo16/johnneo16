@@ -150,9 +150,9 @@ A guide to the rituals of a Bengali wedding, and a shop for the things they need
 
 ### 🎞️ [LifeArchive](https://github.com/johnneo16/lifearchive-public)
 
-<a href="https://github.com/johnneo16/lifearchive-public"><img src="assets/lifearchive.gif" width="100%" alt="The LifeArchive editor: playing a film, grading a sunset with colour wheels, trimming and moving shots, then switching to a tall version"></a>
+<a href="https://github.com/johnneo16/lifearchive-public"><img src="assets/lifearchive.gif" width="100%" alt="The LifeArchive editor: typing an instruction that slows one shot and warms another, grading a sunset with colour wheels, trimming a shot, then switching to a tall version"></a>
 
-Turns a journal entry and your own footage into a film, on your own Mac. Write about a day and it matches each moment to a clip and explains every pick. Then change anything in a live editor: trim, reorder, reframe, rewrite, and grade with colour wheels, or send the cut to DaVinci Resolve. Originals are never touched and nothing is uploaded. Open source under the MIT licence, with a one-command demo. *The clip uses the demo's drawn scenes and invented journal.*
+Turns a journal entry and your own footage into a film, on your own Mac. Write about a day and it matches each moment to a clip and explains every pick. Then say what to change in plain words, like "slow down shot 2", or do it by hand in a live editor: trim, reorder, reframe, rewrite and grade with colour wheels. You can also export the cut for DaVinci Resolve. Originals are never touched and nothing is uploaded. Open source under the MIT licence, with a one-command demo. *The clip uses the demo's drawn scenes and invented journal.*
 
 `Python` · `FFmpeg` · `JavaScript` · `WebGL` · `SQLite` · **[See the code](https://github.com/johnneo16/lifearchive-public)**
 
